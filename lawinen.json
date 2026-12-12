@@ -1,0 +1,234 @@
+{
+"CH-5112": {
+"name": "Südliches Prättigau",
+"valid": {
+"startTime": "2026-12-11T16:00:00Z",
+"endTime": "2026-12-12T16:00:00Z"
+},
+"next": "2026-12-12T07:00:00Z",
+"pub": "2026-12-11T16:00:00Z",
+"danger": [
+{
+"v": "high",
+"sub": "minus",
+"per": "all_day"
+}
+],
+"problems": [
+{
+"type": "new_snow",
+"v": "high",
+"elev": {
+"lowerBound": "2000"
+},
+"asp": [
+"N",
+"NE",
+"E",
+"SE",
+"S",
+"SW",
+"W",
+"NW"
+],
+"core": "Gefahrenstufe \"gross\" (4-) an allen Expositionen über 2000m.",
+"text": "Die Gefährdung bezieht sich vor allem auf alpines Schneesportgelände. \n Neu- und Triebschnee der letzten drei Tage liegen auf einer ungünstigen Altschneeoberfläche. Vereinzelt können Lawinen auch in bodennahen Schichten anreissen. Dies vor allem an sehr steilen Schattenhängen oberhalb von rund 2600 m. In der Nacht sind weiterhin spontane Lawinen möglich. Diese können gross werden. \n Schon einzelne Tourengeher oder Freerider können leicht Lawinen auslösen. Fernauslösungen sind zu erwarten. Wummgeräusche und Risse beim Betreten der Schneedecke können auf die Gefahr hinweisen. \n Für Touren und Variantenabfahrten sind die Verhältnisse sehr kritisch. An diesem ersten sonnigen Tag ist Zurückhaltung angebracht."
+},
+{
+"type": "persistent_weak_layers",
+"v": "high",
+"elev": {
+"lowerBound": "2000"
+},
+"asp": [
+"N",
+"NE",
+"E",
+"SE",
+"S",
+"SW",
+"W",
+"NW"
+],
+"core": "Gefahrenstufe \"gross\" (4-) an allen Expositionen über 2000m.",
+"text": "Die Gefährdung bezieht sich vor allem auf alpines Schneesportgelände. \n Neu- und Triebschnee der letzten drei Tage liegen auf einer ungünstigen Altschneeoberfläche. Vereinzelt können Lawinen auch in bodennahen Schichten anreissen. Dies vor allem an sehr steilen Schattenhängen oberhalb von rund 2600 m. In der Nacht sind weiterhin spontane Lawinen möglich. Diese können gross werden. \n Schon einzelne Tourengeher oder Freerider können leicht Lawinen auslösen. Fernauslösungen sind zu erwarten. Wummgeräusche und Risse beim Betreten der Schneedecke können auf die Gefahr hinweisen. \n Für Touren und Variantenabfahrten sind die Verhältnisse sehr kritisch. An diesem ersten sonnigen Tag ist Zurückhaltung angebracht."
+}
+],
+"snow": "30 bis 60 cm Neu- und Triebschnee wurden in den letzten 3 Tagen auf eine schwache Altschneeoberfläche abgelagert. Diese war vor allem an Schattenhängen aufbauend umgewandelt und locker. Zudem wurde teils Oberflächenreif eingeschneit.\nAn Schattenhängen oberhalb von rund 2600 m liegt an der Basis der Schneedecke eine Schicht aus grobkörnigem, schwachem Altschnee. Auch dort sind Brüche möglich.",
+"act": ""
+},
+"CH-5122": {
+"name": "Schanfigg",
+"valid": {
+"startTime": "2026-12-11T16:00:00Z",
+"endTime": "2026-12-12T16:00:00Z"
+},
+"next": "2026-12-12T07:00:00Z",
+"pub": "2026-12-11T16:00:00Z",
+"danger": [
+{
+"v": "high",
+"sub": "minus",
+"per": "all_day"
+}
+],
+"problems": [
+{
+"type": "new_snow",
+"v": "high",
+"elev": {
+"lowerBound": "2000"
+},
+"asp": [
+"N",
+"NE",
+"E",
+"SE",
+"S",
+"SW",
+"W",
+"NW"
+],
+"core": "Gefahrenstufe \"gross\" (4-) an allen Expositionen über 2000m.",
+"text": "Die Gefährdung bezieht sich vor allem auf alpines Schneesportgelände. \n Neu- und Triebschnee der letzten drei Tage liegen auf einer ungünstigen Altschneeoberfläche. Vereinzelt können Lawinen auch in bodennahen Schichten anreissen. Dies vor allem an sehr steilen Schattenhängen oberhalb von rund 2600 m. In der Nacht sind weiterhin spontane Lawinen möglich. Diese können gross werden. \n Schon einzelne Tourengeher oder Freerider können leicht Lawinen auslösen. Fernauslösungen sind zu erwarten. Wummgeräusche und Risse beim Betreten der Schneedecke können auf die Gefahr hinweisen. \n Für Touren und Variantenabfahrten sind die Verhältnisse sehr kritisch. An diesem ersten sonnigen Tag ist Zurückhaltung angebracht."
+},
+{
+"type": "persistent_weak_layers",
+"v": "high",
+"elev": {
+"lowerBound": "2000"
+},
+"asp": [
+"N",
+"NE",
+"E",
+"SE",
+"S",
+"SW",
+"W",
+"NW"
+],
+"core": "Gefahrenstufe \"gross\" (4-) an allen Expositionen über 2000m.",
+"text": "Die Gefährdung bezieht sich vor allem auf alpines Schneesportgelände. \n Neu- und Triebschnee der letzten drei Tage liegen auf einer ungünstigen Altschneeoberfläche. Vereinzelt können Lawinen auch in bodennahen Schichten anreissen. Dies vor allem an sehr steilen Schattenhängen oberhalb von rund 2600 m. In der Nacht sind weiterhin spontane Lawinen möglich. Diese können gross werden. \n Schon einzelne Tourengeher oder Freerider können leicht Lawinen auslösen. Fernauslösungen sind zu erwarten. Wummgeräusche und Risse beim Betreten der Schneedecke können auf die Gefahr hinweisen. \n Für Touren und Variantenabfahrten sind die Verhältnisse sehr kritisch. An diesem ersten sonnigen Tag ist Zurückhaltung angebracht."
+}
+],
+"snow": "30 bis 60 cm Neu- und Triebschnee wurden in den letzten 3 Tagen auf eine schwache Altschneeoberfläche abgelagert. Diese war vor allem an Schattenhängen aufbauend umgewandelt und locker. Zudem wurde teils Oberflächenreif eingeschneit.\nAn Schattenhängen oberhalb von rund 2600 m liegt an der Basis der Schneedecke eine Schicht aus grobkörnigem, schwachem Altschnee. Auch dort sind Brüche möglich.",
+"act": ""
+},
+"CH-5123": {
+"name": "Davos",
+"valid": {
+"startTime": "2026-12-11T16:00:00Z",
+"endTime": "2026-12-12T16:00:00Z"
+},
+"next": "2026-12-12T07:00:00Z",
+"pub": "2026-12-11T16:00:00Z",
+"danger": [
+{
+"v": "high",
+"sub": "minus",
+"per": "all_day"
+}
+],
+"problems": [
+{
+"type": "new_snow",
+"v": "high",
+"elev": {
+"lowerBound": "2000"
+},
+"asp": [
+"N",
+"NE",
+"E",
+"SE",
+"S",
+"SW",
+"W",
+"NW"
+],
+"core": "Gefahrenstufe \"gross\" (4-) an allen Expositionen über 2000m.",
+"text": "Die Gefährdung bezieht sich vor allem auf alpines Schneesportgelände. \n Neu- und Triebschnee der letzten drei Tage liegen auf einer ungünstigen Altschneeoberfläche. Vereinzelt können Lawinen auch in bodennahen Schichten anreissen. Dies vor allem an sehr steilen Schattenhängen oberhalb von rund 2600 m. In der Nacht sind weiterhin spontane Lawinen möglich. Diese können gross werden. \n Schon einzelne Tourengeher oder Freerider können leicht Lawinen auslösen. Fernauslösungen sind zu erwarten. Wummgeräusche und Risse beim Betreten der Schneedecke können auf die Gefahr hinweisen. \n Für Touren und Variantenabfahrten sind die Verhältnisse sehr kritisch. An diesem ersten sonnigen Tag ist Zurückhaltung angebracht."
+},
+{
+"type": "persistent_weak_layers",
+"v": "high",
+"elev": {
+"lowerBound": "2000"
+},
+"asp": [
+"N",
+"NE",
+"E",
+"SE",
+"S",
+"SW",
+"W",
+"NW"
+],
+"core": "Gefahrenstufe \"gross\" (4-) an allen Expositionen über 2000m.",
+"text": "Die Gefährdung bezieht sich vor allem auf alpines Schneesportgelände. \n Neu- und Triebschnee der letzten drei Tage liegen auf einer ungünstigen Altschneeoberfläche. Vereinzelt können Lawinen auch in bodennahen Schichten anreissen. Dies vor allem an sehr steilen Schattenhängen oberhalb von rund 2600 m. In der Nacht sind weiterhin spontane Lawinen möglich. Diese können gross werden. \n Schon einzelne Tourengeher oder Freerider können leicht Lawinen auslösen. Fernauslösungen sind zu erwarten. Wummgeräusche und Risse beim Betreten der Schneedecke können auf die Gefahr hinweisen. \n Für Touren und Variantenabfahrten sind die Verhältnisse sehr kritisch. An diesem ersten sonnigen Tag ist Zurückhaltung angebracht."
+}
+],
+"snow": "30 bis 60 cm Neu- und Triebschnee wurden in den letzten 3 Tagen auf eine schwache Altschneeoberfläche abgelagert. Diese war vor allem an Schattenhängen aufbauend umgewandelt und locker. Zudem wurde teils Oberflächenreif eingeschneit.\nAn Schattenhängen oberhalb von rund 2600 m liegt an der Basis der Schneedecke eine Schicht aus grobkörnigem, schwachem Altschnee. Auch dort sind Brüche möglich.",
+"act": ""
+},
+"CH-5221": {
+"name": "Domleschg - Lenzerheide",
+"valid": {
+"startTime": "2026-12-11T16:00:00Z",
+"endTime": "2026-12-12T16:00:00Z"
+},
+"next": "2026-12-12T07:00:00Z",
+"pub": "2026-12-11T16:00:00Z",
+"danger": [
+{
+"v": "considerable",
+"sub": "plus",
+"per": "all_day"
+}
+],
+"problems": [
+{
+"type": "new_snow",
+"v": "considerable",
+"elev": {
+"lowerBound": "1800"
+},
+"asp": [
+"N",
+"NE",
+"E",
+"SE",
+"S",
+"SW",
+"W",
+"NW"
+],
+"core": "Gefahrenstufe \"erheblich\" (3+) an allen Expositionen über 1800m.",
+"text": "Neu- und Triebschnee der letzten drei Tage liegen auf einer ungünstigen Altschneeoberfläche. Einzelne Wintersportler können Lawinen auslösen, auch grosse. Einzelne spontane Lawinen sind möglich. \n Vereinzelt können Lawinen auch in bodennahen Schichten anreissen. Dies vor allem an sehr steilen Schattenhängen oberhalb von rund 2600 m. \n Einzelne Wintersportler können Lawinen auslösen, auch grosse. Fernauslösungen sind zu erwarten. Wummgeräusche können auf die Gefahr hinweisen. \n Touren und Variantenabfahrten erfordern viel Erfahrung in der Beurteilung der Lawinengefahr und Zurückhaltung."
+},
+{
+"type": "persistent_weak_layers",
+"v": "considerable",
+"elev": {
+"lowerBound": "1800"
+},
+"asp": [
+"N",
+"NE",
+"E",
+"SE",
+"S",
+"SW",
+"W",
+"NW"
+],
+"core": "Gefahrenstufe \"erheblich\" (3+) an allen Expositionen über 1800m.",
+"text": "Neu- und Triebschnee der letzten drei Tage liegen auf einer ungünstigen Altschneeoberfläche. Einzelne Wintersportler können Lawinen auslösen, auch grosse. Einzelne spontane Lawinen sind möglich. \n Vereinzelt können Lawinen auch in bodennahen Schichten anreissen. Dies vor allem an sehr steilen Schattenhängen oberhalb von rund 2600 m. \n Einzelne Wintersportler können Lawinen auslösen, auch grosse. Fernauslösungen sind zu erwarten. Wummgeräusche können auf die Gefahr hinweisen. \n Touren und Variantenabfahrten erfordern viel Erfahrung in der Beurteilung der Lawinengefahr und Zurückhaltung."
+}
+],
+"snow": "30 bis 60 cm Neu- und Triebschnee wurden in den letzten 3 Tagen auf eine schwache Altschneeoberfläche abgelagert. Diese war vor allem an Schattenhängen aufbauend umgewandelt und locker. Zudem wurde teils Oberflächenreif eingeschneit.\nAn Schattenhängen oberhalb von rund 2600 m liegt an der Basis der Schneedecke eine Schicht aus grobkörnigem, schwachem Altschnee. Auch dort sind Brüche möglich.",
+"act": ""
+}
+}
